@@ -39,7 +39,7 @@ Appointments {
     provider_id: integer
 }
 
-Perscriptions {
+Prescriptions {
     medication_id- integer,
     dosage: integer,
     amount: integer,
@@ -56,6 +56,6 @@ Medications {
 
 }
 
-Specalties { #Possibly Bonus
+Specialties { #Possibly Bonus
     name: integer
 }
