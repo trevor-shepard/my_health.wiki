@@ -1,4 +1,4 @@
-# User
+#  User
 * username: string,
 * name: string,
 * dob: date,
@@ -31,6 +31,7 @@
 #Appointments 
 * user_id: integer,
 * provider_id: integer
+* clinic_id: integer
 
 #Prescriptions 
 * medication_id- integer,
