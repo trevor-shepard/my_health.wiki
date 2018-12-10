@@ -76,3 +76,27 @@
         * Start Over Button
 
     * Footer
+
+
+The following routes, defined in App, will render components between NavBar and Footer.
+
+* /
+  * Patient Profile
+* /login
+  * Session Form
+* /appointment
+  *  Appointments And Visits
+* /appointment
+ * Type of Visit
+* /appointment/demographics
+ * Conform Demographics
+* /appointment/provider
+ * Conform Provider
+* /appointment/schedule
+ * Search Available Appointments
+* /appointment/select
+ * Selection Page
+* /appointment/confirm
+ * Conformation Page
+
+
