@@ -20,6 +20,11 @@
 * `GET /api/appointment/id` - appointment show
 * `POST /api/appointments` - appointment create
 
+## **`prescriptions`**
+* `GET /api/prescriptions` - appointment index
+* `GET /api/prescriptions/id` - appointment show
+* `POST /api/prescriptions` - appointment update
+
 
 
 
