@@ -87,16 +87,16 @@ The following routes, defined in App, will render components between NavBar and 
 * /appointment
   *  Appointments And Visits
 * /appointment
- * Type of Visit
+  * Type of Visit
 * /appointment/demographics
- * Conform Demographics
+  * Conform Demographics
 * /appointment/provider
- * Conform Provider
+  * Conform Provider
 * /appointment/schedule
- * Search Available Appointments
+  * Search Available Appointments
 * /appointment/select
- * Selection Page
+  * Selection Page
 * /appointment/confirm
- * Conformation Page
+  * Conformation Page
 
 
