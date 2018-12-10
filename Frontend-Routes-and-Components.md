@@ -1,5 +1,6 @@
 * Root
   * App
+
     * Navbar
       * Logo
       * Messaging
@@ -24,5 +25,33 @@
         * Pay Bill
         * Care Team
           * Provider Profile Link
-    * Navbar
+
+    * Appointments And Visits
+      * Upcoming Visits
+        * list item
+      * Past Vists
+        * list item
+          * Date
+          * Provider
+      * Calendar Sidebar (Schedule 
+     
+    * Schedule Appointments
+      * Type of visit
+        * New Problem
+        * Follow-Up
+        * Annual Wellness Edam/Physical 
+        * Well Child Check
+
+
+      * Confirm demographic info
+        * Patient info Display
+        * Edit Demographics Button
+        * Validate info checkbox
+        * Continue Button
+        * Start Over Button
+
+
+
+
+
     * Footer
