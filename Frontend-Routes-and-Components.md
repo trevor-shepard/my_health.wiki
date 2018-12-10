@@ -1,6 +1,5 @@
 * Root
   * App
-
     * Navbar
       * Logo
       * Messaging
