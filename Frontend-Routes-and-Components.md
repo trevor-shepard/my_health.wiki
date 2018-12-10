@@ -74,7 +74,10 @@
         * Make Appointment Button
         * Back Button
         * Start Over Button
-
+    * Prescriptions Index
+      * Prescriptions List
+         * Prescription show
+      * Prescription update
     * Footer
 
 
@@ -98,5 +101,7 @@ The following routes, defined in App, will render components between NavBar and 
   * Selection Page
 * /appointment/confirm
   * Conformation Page
+* /prescription
+  * Prescription Index 
 
 
