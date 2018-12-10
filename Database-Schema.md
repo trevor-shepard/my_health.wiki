@@ -24,23 +24,23 @@
 * start-time-hour: integer
 * shift-length
 
-#Clinic 
+# Clinic 
 * name: string,
 * address: string,
 
-#Appointments 
+# Appointments 
 * user_id: integer,
 * provider_id: integer
 * clinic_id: integer
 
-#Prescriptions 
+# Prescriptions 
 * medication_id- integer,
 * dosage: integer,
 * amount: integer,
 * refills: integer
-* perscribing_clinition_id: integer,
+* prescribing_clinician_id: integer,
 * user_id: integer
 
-#Medications 
+# Medications 
 * name: string,
 * brand-name: string
