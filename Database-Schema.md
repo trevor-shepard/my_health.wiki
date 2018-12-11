@@ -8,7 +8,7 @@
 |`fname`   |string   |not null   |
 |`lname`   |string   |not null   |
 |`dob`   |date   |not null   |
-|`email`   |string   |not null, unique   |
+
 * `has_many` appointments
 * `has_many` prescriptions
 
