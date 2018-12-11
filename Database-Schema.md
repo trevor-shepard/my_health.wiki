@@ -2,6 +2,8 @@
 |column name   |data type   |details   |
 |---|---|---|
 |`id`   |integer   |not null, primary key   |
+|`session_token`   |string   |not null, unique, indexed   |
+|`password_digest`   |string   |not null  |
 |`username`   |string   |not null, indexed, unique   |
 |`fname`   |string   |not null   |
 |`lname`   |string   |not null   |
