@@ -62,6 +62,12 @@ Sample State {
     errors {
         appointments: []
 
-    }
+    },
+    ui {
+        formDisplay: {
+            provider: 'Jen Beaudin',
+            apptType: 'wellness'
+            location: 'Portland, OR'
+        }
 }
 ```
