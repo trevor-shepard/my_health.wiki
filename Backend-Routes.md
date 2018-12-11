@@ -13,11 +13,11 @@
 
 ## **`providers`**
 * `GET /api/providers` - providers index
-* `GET /api/provider/id` - provider show
+* `GET /api/providers/:id` - provider show
 
 ## **`appointments`**
 * `GET /api/appointments` - appointment index
-* `GET /api/appointment/id` - appointment show
+* `GET /api/appointments/:id` - appointment show
 * `PATCH /api/appointments/:id` - appointment create
 * `DELETE /api/appointments/:id` - appointment destroy
 
