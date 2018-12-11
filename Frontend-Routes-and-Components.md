@@ -74,10 +74,18 @@
         * Make Appointment Button
         * Back Button
         * Start Over Button
+
     * Prescriptions Index
       * Prescriptions List
          * Prescription show
       * Prescription update
+    
+    * Search
+        * Search Input
+        * Result List
+        
+    * Article Display
+      
     * Footer
 
 
@@ -87,21 +95,17 @@ The following routes, defined in App, will render components between NavBar and 
   * Patient Profile
 * /login
   * Session Form
-* /appointment
-  *  Appointments And Visits
-* /appointment
-  * Type of Visit
-* /appointment/demographics
-  * Conform Demographics
-* /appointment/provider
-  * Conform Provider
-* /appointment/schedule
-  * Search Available Appointments
-* /appointment/select
-  * Selection Page
-* /appointment/confirm
-  * Conformation Page
+* /appointment/new
+  *  Appointment Form
+* /appointment/:appointmentID
+  * Appointment Show / Update
 * /prescription
-  * Prescription Index 
+  * Prescription Index
+* /prescription/:prescriptionID
+  * Prescription Show / Update
+* /search
+ * Search Page
+* /article/:articleID
+ * Article Show
 
 
