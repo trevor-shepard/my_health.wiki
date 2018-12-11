@@ -1,37 +1,36 @@
-* Root
-  * App
-    * Navbar
+* `Root`
+  * `App`
+    * `Navbar`
     * (main component goes here)
-    * Footer
+    * `Footer`
 ___
 
-**The following routes, defined in App, will render components between NavBar and Footer**
+The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
-  * PatientProfile
+* `/`
+  * `PatientProfile`
 ___
-* /login
-  * SessionForm
+* `/login`
+  * `SessionForm`
 ___
 
-* /appointment/new
-  *  AppointmentForm
+* `/appointment/new`
+  *  `AppointmentForm`
 ___
-* /appointment/:appointmentID
-  * AppointmentItem
-  * AppointmentForm
+* `/appointment/:appointmentID`
+  * `AppointmentItem`
+  * `AppointmentForm`
 ___
-* /prescription
-  * PrescriptionIndex
+* `/prescription`
+  * `PrescriptionIndex`
 ___
-* /prescription/:prescriptionID
-  * PrescriptionItem
-  * PrescriptionForm
+* `/prescription/:prescriptionID`
+  * `Prescription Show / Update`
 ___
-* /search
-  * SearchInput
-  * ResultList
-    * ResultItem
+* `/search`
+  * `SearchInput`
+  * `ResultList`
+    * `ResultItem`
 ___
-* /article/:articleID
-  * ArticleItem
+* `/article/:articleID`
+  * `ArticleItem`
