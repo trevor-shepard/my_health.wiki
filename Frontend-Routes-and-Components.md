@@ -25,7 +25,8 @@ ___
   * PrescriptionIndex
 ___
 * /prescription/:prescriptionID
-  * Prescription Show / Update
+  * PrescriptionItem
+  * PrescriptionForm
 ___
 * /search
   * SearchInput
