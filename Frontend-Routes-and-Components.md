@@ -15,8 +15,12 @@ ___
 ___
 
 * `/appointments/new`
-
   *  `AppointmentForm`
+    * `sidebarItem`
+    * `TypeVisitComponent`
+    * `DemographicsComponent`
+    * `ProviderSelectComponent`
+    * `ScheudleSelectComponent`
 ___
 * `/appointments/:appointmentID`
   * `AppointmentItem`
