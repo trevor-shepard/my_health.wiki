@@ -14,17 +14,18 @@ ___
   * `SessionForm`
 ___
 
-* `/appointment/new`
+* `/appointments/new`
+
   *  `AppointmentForm`
 ___
-* `/appointment/:appointmentID`
+* `/appointments/:appointmentID`
   * `AppointmentItem`
   * `AppointmentForm`
 ___
-* `/prescription`
+* `/prescriptions`
   * `PrescriptionIndex`
 ___
-* `/prescription/:prescriptionID`
+* `/prescriptions/:prescriptionID`
   * `Prescription Show / Update`
 ___
 * `/search`
@@ -32,5 +33,5 @@ ___
   * `ResultList`
     * `ResultItem`
 ___
-* `/article/:articleID`
+* `/articles/:articleID`
   * `ArticleItem`
