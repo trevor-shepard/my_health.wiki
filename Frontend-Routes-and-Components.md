@@ -1,111 +1,36 @@
 * Root
   * App
     * Navbar
-      * Logo
-      * Messaging
-      * Visits
-      * Health
-      * Billing
-      * Settings
-      * Logout
-
-    * Patient Profile
-      * To-Do List
-        * list item
-      * Upcoming Appointments
-        * Appointment list
-          * Appointment list item
-        * Calendar
-      * Quick Links Sidebar
-        * View Test Results
-        * Send a message
-        * Schedule an Appointment
-        * Refill Medications
-        * Pay Bill
-        * Care Team
-          * Provider Profile Link
-
-    * Appointments And Visits
-      * Upcoming Visits
-        * list item
-      * Past Vists
-        * list item
-          * Date
-          * Provider
-      * Calendar Sidebar (Schedule 
-     
-    * Schedule Appointments
-      * Type of visit
-        * New Problem
-        * Follow-Up
-        * Annual Wellness Edam/Physical 
-        * Well Child Check
-
-
-      * Confirm Demographics
-        * Patient info Display
-        * Edit Demographics Button
-        * Validate info checkbox
-        * Continue Button
-        * Start Over Button
-
-      * Conform Provider
-        * Provider List
-        * Continue Button
-        * Start Over Button
-        * Back Button
-        
-      * Search Available Appointments
-        * From Date Field
-        * To Date Field
-        * Time List
-          * All Available button
-          * User my preferences button
-          * Other
-            * Time Selection List
-     
-      * Selection Page
-        * Selection List
-          * Selection Item
-
-      * Conformation Page
-        * Appointment detail show
-        * Reason for appointment input
-        * Make Appointment Button
-        * Back Button
-        * Start Over Button
-
-    * Prescriptions Index
-      * Prescriptions List
-         * Prescription show
-      * Prescription update
-    
-    * Search
-        * Search Input
-        * Result List
-        
-    * Article Display
-      
+    * (main component goes here)
     * Footer
+___
 
-
-The following routes, defined in App, will render components between NavBar and Footer.
+**The following routes, defined in App, will render components between NavBar and Footer**
 
 * /
-  * Patient Profile
+  * PatientProfile
+___
 * /login
-  * Session Form
+  * SessionForm
+___
+
 * /appointment/new
-  *  Appointment Form
+  *  AppointmentForm
+___
 * /appointment/:appointmentID
-  * Appointment Show / Update
+  * AppointmentItem
+  * AppointmentForm
+___
 * /prescription
-  * Prescription Index
+  * PrescriptionIndex
+___
 * /prescription/:prescriptionID
   * Prescription Show / Update
+___
 * /search
- * Search Page
+  * SearchInput
+  * ResultList
+    * ResultItem
+___
 * /article/:articleID
- * Article Show
-
-
+  * ArticleItem
