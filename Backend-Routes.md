@@ -22,9 +22,9 @@
 * `DELETE /api/appointments/:id` - appointment destroy
 
 ## **`prescriptions`**
-* `GET /api/prescriptions` - appointment index
-* `GET /api/prescriptions/:id` - appointment show
-* `POST /api/prescriptions` - appointment update
+* `GET /api/prescriptions` - prescriptions index
+* `GET /api/prescriptions/:id` - prescriptions show
+* `POST /api/prescriptions` - prescriptions create
 
 
 
