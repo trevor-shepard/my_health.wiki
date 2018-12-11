@@ -1,9 +1,30 @@
-#  User
-* username: string,
-* name: string,
-* dob: date,
-* email_address: string  
 
+|column name   |data type   |details   |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+##  `users`
+|column name   |data type   |details   |
+|---|---|---|
+|`id`   |integer   |not null, primary key   |
+|`username`   |string   |not null, indexed, unique   |
+|`fname`   |string   |not null   |
+|`lname`   |string   |not null   |
+|`dob`   |date   |not null   |
+|`email`   |string   |not null, unique   |
+
+## `appointments`
+|column name   |data type   |details   |
+|---|---|---|
+|user_id   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
 # Appointments
 * user_id: integer,
 * provider_id: integer,
