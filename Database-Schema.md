@@ -37,7 +37,7 @@
 * `belongs_to` provider 
 * `belongs_to` clinic 
 
-## `shifts` joins table between Providers and Clinic
+## `shifts` joins table between providers and clinics
 |column name   |data type   |details   |
 |---|---|---|
 |`id`   |integer   |not null, primary key   |
@@ -86,4 +86,38 @@
 |`name   |string   |not_null, unique   |
 |`brand_name`   |string   |not_null, unique   |
 * `has_many` prescriptions
+
+
+
+## `articles`
+|column name   |data type   |details   |
+|---|---|---|
+|`id`   |integer   |not null, primary key   |
+|`name   |string   |not_null, unique   |
+|`author   |string   |not_null   |
+|`publisher   |string   |not_null   |
+|`publish_date   |date   |not_null   |
+|`text`   |text   |not_null, unique   |
+* `has_many` tags
+* `has_many` categories (through tags)
+
+## `categories`
+|column name   |data type   |details   |
+|---|---|---|
+|`id`   |integer   |not null, primary key   |
+|`name   |string   |not_null, unique   |
+|`description   |string   |not_null   |
+* `has_many` tags
+* `has_many` articles (through tags)
+
+## `tags` joins table between tags and categories
+|column name   |data type   |details   |
+|---|---|---|
+|`id`   |integer   |not null, primary key   |
+|`article_id`  |integer   |not_null, indexed, foreign key   |
+|`category_id`  |integer   |not_null, indexed, foreign key   |
+* `belongs_to` article_id
+* `belongs_to` category
+
+
 
