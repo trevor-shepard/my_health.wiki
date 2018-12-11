@@ -18,11 +18,12 @@
 ## **`appointments`**
 * `GET /api/appointments` - appointment index
 * `GET /api/appointment/id` - appointment show
-* `POST /api/appointments` - appointment create
+* `PATCH /api/appointments/:id` - appointment create
+* `DELETE /api/appointments/:id` - appointment destroy
 
 ## **`prescriptions`**
 * `GET /api/prescriptions` - appointment index
-* `GET /api/prescriptions/id` - appointment show
+* `GET /api/prescriptions/:id` - appointment show
 * `POST /api/prescriptions` - appointment update
 
 
