@@ -21,14 +21,7 @@ Sample State {
                 address: '5050 Northeast Hoyt Street Suite 454'
                 
             }
-        }
-
-    },
-    session {
-        token: 'session_token'
-
-    },
-    scheduling {
+        },
         shifts {
             1: {
                 provider_id: 1
@@ -42,16 +35,33 @@ Sample State {
                 user_id: 1
                 clinic_id: 1
             }
-        }
+        },
+        perscriptions {
+            1: {
+                name: 'advil'
+                dosage: "80"
+                refills: 2
+                provider_id: 1
+                user_id: 1
+            },
+        articles {
+            1: {
+                title: 'Fighting Fatigue',
+                text: 'lots of text',
+                author: 'Aubre Gilbert'
+            }
+        },
+        
+    }
+
+    },
+    session {
+        token: 'session_token'
+
+    },
+    errors {
+        appointments: []
 
     }
-    perscriptions {
-        name: 'advil'
-        dosage: "80"
-        refills: 2
-        provider_id: 1
-        user_id: 1
-    }
-   
 }
 ```
