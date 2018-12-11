@@ -1,4 +1,10 @@
 
+|column name   |data type   |details   |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
 ##  `users`
 |column name   |data type   |details   |
 |---|---|---|
@@ -13,9 +19,9 @@
 |column name   |data type   |details   |
 |---|---|---|
 |`id`   |integer   |not null, primary key   |
-|user_id   |integer   |not_null, indexed   |
-|provider_id   |integer   |not_null, indexed   |
-|clinic_id   |integer   |not_null, indexed   |
+|user_id   |integer   |not_null, indexed, foreign key   |
+|provider_id   |integer   |not_null, indexed, foreign key   |
+|clinic_id   |integer   |not_null, indexed, foreign key   |
 |date   |date   |not_null   |
 |start  |time   |not_null   |
 |end   |time   |not_null   |
@@ -35,8 +41,8 @@
 |column name   |data type   |details   |
 |---|---|---|
 |`id`   |integer   |not null, primary key   |
-|clinic_id   |integer   |not_null, indexed   |
-|provider_id   |integer   |not_null, indexed   |
+|clinic_id   |integer   |not_null, indexed, foreign key   |
+|provider_id   |integer   |not_null, indexed, foreign key   |
 |start   |time   |not_null   |
 |end   |time   |not_null   |
 |date   |date   |not_null   |
@@ -59,9 +65,9 @@
 |column name   |data type   |details   |
 |---|---|---|
 |`id`   |integer   |not null, primary key   |
-|medication_id   |integer   |not_null, indexed   |
-|provider_id  |integer   |not_null, indexed   |
-|user_id  |integer   |not_null, indexed   |
+|medication_id   |integer   |not_null, indexed, foreign key   |
+|provider_id  |integer   |not_null, indexed, foreign key   |
+|user_id  |integer   |not_null, indexed, foreign key   |
 |count   |integer   |not_null   |
 |refills   |integer   |not_null   |
 
