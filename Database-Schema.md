@@ -18,7 +18,6 @@
 |`id`   |integer   |not null, primary key   |
 |`fname`   |string   |not_null   |
 |`lname`   |string   | not_null  |
-|`type`   |string   |not_null   |
 |`degree`   |string   |not_null   |
 * `has_many` appointments
 * `has_many` shifts
