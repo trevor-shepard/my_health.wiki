@@ -22,6 +22,7 @@
 * `has_many` appointments
 * `has_many` shifts
 * `has_many` clinics (through shifts)
+* `has_many` prescriptions
 
 
 ## `appointments`
