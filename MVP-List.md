@@ -28,7 +28,7 @@ MyChart, a Providence MyChart clone, is a patient resource dashboard for patient
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 4. Prescription CRUD (12/17/18, 2 days)
+### 5. Prescription CRUD (12/17/18, 2 days)
 * Users can see prescriptions
 * Users can refill prescriptions if available
 * Adequate styling
@@ -36,17 +36,17 @@ MyChart, a Providence MyChart clone, is a patient resource dashboard for patient
 * Adequate and appropriate seeds to demonstrate the feature
 
 
-### 5. Health Search (12/19/18, 1 day)
+### 6. Health Search (12/19/18, 1 day)
 * Users can search database for answers of a variety of health topics
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Message Providers (12/20/18, 1 day)
+### 7. Message Providers (12/20/18, 1 day)
 * Users can send/receive messages from Providers
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 7. Production README (12/21/18, .5 day)
+### 8. Production README (12/21/18, .5 day)
 * Users can send/receive messages from Providers
