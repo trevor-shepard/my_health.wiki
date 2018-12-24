@@ -107,8 +107,8 @@
 |column name   |data type   |details   |
 |---|---|---|
 |`id`   |integer   |not null, primary key   |
-|`name   |string   |not_null, unique   |
-|`description   |string   |not_null   |
+|`name`   |string   |not_null, unique   |
+|`description`   |string   |not_null   |
 * `has_many` tags
 * `has_many` articles (through tags)
 
