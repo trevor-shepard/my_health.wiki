@@ -85,7 +85,7 @@
 |column name   |data type   |details   |
 |---|---|---|
 |`id`   |integer   |not null, primary key   |
-|`name   |string   |not_null, unique   |
+|`name`   |string   |not_null, unique   |
 |`brand_name`   |string   |not_null, unique   |
 * `has_many` prescriptions
 
